@@ -1,1 +1,132 @@
-# Streamlit_Sales_Dashboard-
+# 📊 Automated EDA Dashboard
+
+## 📌 Project Overview
+
+The **Automated EDA Dashboard** is a Python-based web application developed using Streamlit. It helps users perform Exploratory Data Analysis (EDA) on CSV datasets through an interactive dashboard.
+
+Users can upload their own CSV files and quickly explore dataset information, summary statistics, missing values, duplicate records, and numerical data visualizations without writing manual analysis code.
+
+## 🎯 Project Objectives
+
+- Simplify the process of Exploratory Data Analysis.
+- Understand dataset structure and dimensions.
+- Identify missing values and duplicate records.
+- Generate descriptive statistical summaries.
+- Visualize numerical data distributions.
+- Allow users to download the uploaded dataset.
+
+## 🚀 Features
+
+### 1. CSV File Upload
+- Upload datasets in CSV format.
+- Read uploaded files using Pandas.
+
+### 2. Dataset Overview
+Displays important dataset information:
+- Total Rows
+- Total Columns
+- Total Missing Values
+- Total Duplicate Rows
+
+### 3. Data Preview
+- View the first few rows of the dataset.
+- Select the number of rows to display.
+- Check column data types.
+
+### 4. Summary Statistics
+- Generate descriptive statistics.
+- Analyze numerical and categorical columns.
+
+### 5. Missing Value Analysis
+- Calculate missing values for each column.
+- Calculate missing-value percentages.
+- Display missing-value counts using a bar chart.
+
+### 6. Data Visualization
+- Select numerical columns.
+- Generate histograms.
+- Understand numerical data distributions.
+
+### 7. Download Dataset
+- Download the loaded dataset as a CSV file.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Streamlit | Interactive dashboard |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computing |
+| Matplotlib | Data visualization |
+
+## 📂 Project Structure
+
+```text
+Automated-EDA-Dashboard/
+│
+├── eda_app.py
+├── requirements.txt
+├── README.md
+│
+└── docs/
+    └── Automated_EDA_Dashboard_Documentation.pdf
+```
+
+## ⚙️ Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### Step 2: Navigate to Project Directory
+
+```bash
+cd Automated-EDA-Dashboard
+```
+
+### Step 3: Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the Application
+
+```bash
+streamlit run eda_app.py
+```
+
+The application will open in your web browser.
+
+## 📊 Dashboard Screenshots
+
+
+
+## 📄 Project Documentation
+
+For detailed information about the project, installation, features, and implementation, see:
+
+Automated_EDA_Dashboard_Documentation.pdf
+
+## 🔮 Future Improvements
+
+- Add data cleaning functionality.
+- Add missing-value handling techniques.
+- Implement duplicate record removal.
+- Add outlier detection.
+- Support Excel file uploads.
+- Add more interactive charts and visualizations.
+- Add data filtering options.
+
+## 👨‍💻 Author
+
+**Aniket Dhote**
+
+GitHub: https://github.com/aniketdhote0
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
