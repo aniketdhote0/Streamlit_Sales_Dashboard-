@@ -102,6 +102,13 @@ streamlit run eda_app.py
 The application will open in your web browser.
 
 ## 📊 Dashboard Screenshots
+1. Data Preview
+<img width="1858" height="918" alt="Screenshot 2026-12-22 162439" src="https://github.com/user-attachments/assets/7eae1681-2530-48d5-8cbd-d60d3e3bd45c" />
+2. Summary Statistics
+<img width="1852" height="892" alt="Screenshot 2026-12-22 162514" src="https://github.com/user-attachments/assets/28dab78a-3210-4708-809c-478f351ade2b" />
+3. Data Visualization
+<img width="1852" height="912" alt="Screenshot 2026-12-22 162659" src="https://github.com/user-attachments/assets/b423ddc9-0256-4deb-8a39-20a03e07d939" />
+
 
 
 
