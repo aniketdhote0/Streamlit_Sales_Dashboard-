@@ -128,6 +128,14 @@ Automated_EDA_Dashboard_Documentation.pdf
 - Add more interactive charts and visualizations.
 - Add data filtering options.
 
+## 🌐 Live Demo
+
+The Automated EDA Dashboard is deployed and available online.
+
+🚀 **Try the Application:** [Click Here to Open Live Dashboard](https://automated-eda-dashboard.streamlit.app/)
+
+You can upload your own CSV dataset and explore its summary statistics, missing values, duplicate records, and numerical visualizations directly through the web application.
+
 ## 👨‍💻 Author
 
 **Aniket Dhote**
